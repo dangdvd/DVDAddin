@@ -108,7 +108,10 @@ Phím tắt:
 - Alt+s  :  Trích xuất văn bản từ ảnh chụp màn hình (kể từ phiên bản 2.7.2)
 
 --------------------------------------------------------------------------------------
-
+**Cập nhật: 2.9.0 - 09/12/2026**
+- Bổ sung tính năng trên Excel online và Google sheet.
+- Cải tiến tính năng kết nối AI bằng MCP mà không cần API.
+  
 **Cập nhật: 2.8.9 - 13/11/2026**
 - Cải tiến và sửa lỗi.
 - Bổ sung tính năng MCP để dùng AI mà không cần API.
